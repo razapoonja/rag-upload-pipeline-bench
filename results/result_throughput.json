@@ -1,0 +1,56 @@
+{
+  "mode": "throughput",
+  "n": 50000,
+  "elapsed_s": 57.9,
+  "files_per_s": 863.6,
+  "states": {
+    "CLEAN": 50000
+  },
+  "invariants": {
+    "all_clean": true,
+    "uploads_with_more_than_one_accepted_finish": 0,
+    "uploads_with_accepted_finish": 50000,
+    "accepted_finish_attempt_differs_from_final_attempt": 0,
+    "outbox_rows": 50000,
+    "outbox_unsent": 0,
+    "max_attempt": 1
+  },
+  "counts": {
+    "confirm_moved": 50000,
+    "relayed": 50000,
+    "claims": 50000,
+    "finish_ok": 50000
+  },
+  "latency": {
+    "create_bulk_total": {
+      "n": 1,
+      "p50_ms": 123.31,
+      "p99_ms": 123.31,
+      "mean_ms": 123.31
+    },
+    "confirm_tx": {
+      "n": 50000,
+      "p50_ms": 7.61,
+      "p99_ms": 29.31,
+      "mean_ms": 9.19
+    },
+    "relay_batch": {
+      "n": 9614,
+      "p50_ms": 8.59,
+      "p99_ms": 28.89,
+      "mean_ms": 9.89
+    },
+    "claim_tx": {
+      "n": 50000,
+      "p50_ms": 5.09,
+      "p99_ms": 23.94,
+      "mean_ms": 6.54
+    },
+    "finish_tx": {
+      "n": 50000,
+      "p50_ms": 6.8,
+      "p99_ms": 28.55,
+      "mean_ms": 8.45
+    }
+  }
+}

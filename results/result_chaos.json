@@ -1,0 +1,65 @@
+{
+  "mode": "chaos",
+  "n": 20000,
+  "elapsed_s": 56.27,
+  "files_per_s": 355.4,
+  "states": {
+    "CLEAN": 20000
+  },
+  "invariants": {
+    "all_clean": true,
+    "uploads_with_more_than_one_accepted_finish": 0,
+    "uploads_with_accepted_finish": 20000,
+    "accepted_finish_attempt_differs_from_final_attempt": 0,
+    "outbox_rows": 20000,
+    "outbox_unsent": 0,
+    "max_attempt": 3
+  },
+  "counts": {
+    "event_duplicates": 4009,
+    "confirm_moved": 20000,
+    "confirm_noop": 4009,
+    "relayed": 20000,
+    "broker_duplicates": 2151,
+    "claims": 20657,
+    "claim_noop": 25071,
+    "worker_deaths": 640,
+    "finish_ok": 20000,
+    "slow_workers": 402,
+    "relay_crashes_after_publish": 181,
+    "sweeper_requeued": 21985,
+    "finish_fenced_out": 15
+  },
+  "latency": {
+    "create_bulk_total": {
+      "n": 1,
+      "p50_ms": 47.24,
+      "p99_ms": 47.24,
+      "mean_ms": 47.24
+    },
+    "confirm_tx": {
+      "n": 24009,
+      "p50_ms": 4.57,
+      "p99_ms": 20.24,
+      "mean_ms": 5.56
+    },
+    "relay_batch": {
+      "n": 7438,
+      "p50_ms": 3.46,
+      "p99_ms": 20.17,
+      "mean_ms": 4.38
+    },
+    "claim_tx": {
+      "n": 45728,
+      "p50_ms": 3.24,
+      "p99_ms": 23.64,
+      "mean_ms": 5.67
+    },
+    "finish_tx": {
+      "n": 20015,
+      "p50_ms": 1.31,
+      "p99_ms": 20.22,
+      "mean_ms": 3.14
+    }
+  }
+}

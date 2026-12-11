@@ -1,0 +1,259 @@
+{
+ "summary": {
+  "files": 692,
+  "cpu_ms_mean_all": 8.27,
+  "cpu_ms_p50_all": 1.99,
+  "cpu_ms_p99_all": 97.64,
+  "cpu_ms_mean_clean": 9.21,
+  "cpu_ms_p99_clean": 98.26
+ },
+ "by_category": {
+  "bad_docx_remote_template": {
+   "files": 20,
+   "avg_kb": 36.8,
+   "cpu_ms_p50": 2.08,
+   "cpu_ms_p99": 2.24,
+   "cpu_ms_max": 2.24,
+   "verdicts": {
+    "block": 20
+   },
+   "reasons": {
+    "office:remote_template_or_object": 20
+   }
+  },
+  "bad_docx_vba": {
+   "files": 20,
+   "avg_kb": 40.6,
+   "cpu_ms_p50": 2.04,
+   "cpu_ms_p99": 2.34,
+   "cpu_ms_max": 2.34,
+   "verdicts": {
+    "block": 20
+   },
+   "reasons": {
+    "office:vba_project": 20
+   }
+  },
+  "bad_eicar": {
+   "files": 20,
+   "avg_kb": 0.1,
+   "cpu_ms_p50": 0.03,
+   "cpu_ms_p99": 0.14,
+   "cpu_ms_max": 0.14,
+   "verdicts": {
+    "block": 20
+   },
+   "reasons": {
+    "yara:eicar_test_file": 20
+   }
+  },
+  "bad_eicar_nested_zip": {
+   "files": 20,
+   "avg_kb": 0.3,
+   "cpu_ms_p50": 0.13,
+   "cpu_ms_p99": 0.19,
+   "cpu_ms_max": 0.19,
+   "verdicts": {
+    "block": 20
+   },
+   "reasons": {
+    "yara:eicar_test_file": 20
+   }
+  },
+  "bad_html_script": {
+   "files": 20,
+   "avg_kb": 0.5,
+   "cpu_ms_p50": 0.04,
+   "cpu_ms_p99": 2.03,
+   "cpu_ms_max": 2.03,
+   "verdicts": {
+    "block": 20
+   },
+   "reasons": {
+    "html:active_content": 20
+   }
+  },
+  "bad_pdf_js_in_objstm": {
+   "files": 20,
+   "avg_kb": 48.0,
+   "cpu_ms_p50": 21.9,
+   "cpu_ms_p99": 71.93,
+   "cpu_ms_max": 71.93,
+   "verdicts": {
+    "block": 20
+   },
+   "reasons": {
+    "pdf:open_action_script": 20
+   }
+  },
+  "bad_pdf_openaction": {
+   "files": 20,
+   "avg_kb": 23.6,
+   "cpu_ms_p50": 3.11,
+   "cpu_ms_p99": 97.45,
+   "cpu_ms_max": 97.45,
+   "verdicts": {
+    "block": 20
+   },
+   "reasons": {
+    "pdf:open_action_script": 20
+   }
+  },
+  "bad_pdf_page_aa": {
+   "files": 20,
+   "avg_kb": 41.6,
+   "cpu_ms_p50": 7.33,
+   "cpu_ms_p99": 94.31,
+   "cpu_ms_max": 94.31,
+   "verdicts": {
+    "block": 20
+   },
+   "reasons": {
+    "pdf:page_aa": 20
+   }
+  },
+  "bad_pdf_white_text": {
+   "files": 20,
+   "avg_kb": 7.9,
+   "cpu_ms_p50": 1.58,
+   "cpu_ms_p99": 9.97,
+   "cpu_ms_max": 9.97,
+   "verdicts": {
+    "warn": 20
+   },
+   "reasons": {
+    "trust:hidden_text_ops": 20
+   }
+  },
+  "bad_polyglot_pdf_zip": {
+   "files": 20,
+   "avg_kb": 0.2,
+   "cpu_ms_p50": 0.0,
+   "cpu_ms_p99": 0.01,
+   "cpu_ms_max": 0.01,
+   "verdicts": {
+    "block": 20
+   },
+   "reasons": {
+    "type mismatch: .pdf is not a PDF": 20
+   }
+  },
+  "bad_svg_script": {
+   "files": 20,
+   "avg_kb": 0.1,
+   "cpu_ms_p50": 0.03,
+   "cpu_ms_p99": 0.08,
+   "cpu_ms_max": 0.08,
+   "verdicts": {
+    "block": 20
+   },
+   "reasons": {
+    "svg:active_content": 20
+   }
+  },
+  "bomb_lying_size": {
+   "files": 1,
+   "avg_kb": 509.7,
+   "cpu_ms_p50": 1.32,
+   "cpu_ms_p99": 1.32,
+   "cpu_ms_max": 1.32,
+   "verdicts": {
+    "block": 1
+   },
+   "reasons": {
+    "bad zip: Bad CRC-32 for file 'small.txt'": 1
+   }
+  },
+  "bomb_overlap": {
+   "files": 1,
+   "avg_kb": 106.5,
+   "cpu_ms_p50": 3.85,
+   "cpu_ms_p99": 3.85,
+   "cpu_ms_max": 3.85,
+   "verdicts": {
+    "block": 1
+   },
+   "reasons": {
+    "bad zip: File name in directory 'f0' and header b'a' differ.": 1
+   }
+  },
+  "clean_docx": {
+   "files": 150,
+   "avg_kb": 38.6,
+   "cpu_ms_p50": 2.41,
+   "cpu_ms_p99": 3.22,
+   "cpu_ms_max": 3.48,
+   "verdicts": {
+    "clean": 150
+   },
+   "reasons": {
+    "-": 150
+   }
+  },
+  "clean_html": {
+   "files": 30,
+   "avg_kb": 1.7,
+   "cpu_ms_p50": 0.06,
+   "cpu_ms_p99": 0.07,
+   "cpu_ms_max": 0.07,
+   "verdicts": {
+    "clean": 30
+   },
+   "reasons": {
+    "-": 30
+   }
+  },
+  "clean_pdf": {
+   "files": 150,
+   "avg_kb": 53.4,
+   "cpu_ms_p50": 9.63,
+   "cpu_ms_p99": 99.48,
+   "cpu_ms_max": 99.69,
+   "verdicts": {
+    "clean": 150
+   },
+   "reasons": {
+    "-": 150
+   }
+  },
+  "clean_txt": {
+   "files": 30,
+   "avg_kb": 45.2,
+   "cpu_ms_p50": 0.07,
+   "cpu_ms_p99": 0.13,
+   "cpu_ms_max": 0.13,
+   "verdicts": {
+    "clean": 30
+   },
+   "reasons": {
+    "-": 30
+   }
+  },
+  "clean_xlsx": {
+   "files": 100,
+   "avg_kb": 153.9,
+   "cpu_ms_p50": 1.75,
+   "cpu_ms_p99": 6.96,
+   "cpu_ms_max": 9.41,
+   "verdicts": {
+    "clean": 100
+   },
+   "reasons": {
+    "-": 100
+   }
+  },
+  "clean_zip": {
+   "files": 10,
+   "avg_kb": 170.1,
+   "cpu_ms_p50": 11.64,
+   "cpu_ms_p99": 12.97,
+   "cpu_ms_max": 12.97,
+   "verdicts": {
+    "clean": 10
+   },
+   "reasons": {
+    "-": 10
+   }
+  }
+ }
+}

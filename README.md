@@ -1,6 +1,6 @@
 # Upload pipeline benchmarks
 
-Benchmarks and failure tests for the state table, outbox and scanner checks described in the article [One 401 would have let every file into our RAG pipeline unscanned](https://medium.com/p/317536e99939).
+Benchmarks and failure tests for the state table, outbox and scanner checks described in the article [What a production-grade RAG pipeline looks like, from upload to answer](https://medium.com/p/317536e99939).
 
 ## Setup
 

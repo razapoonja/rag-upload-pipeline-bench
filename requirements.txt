@@ -1,0 +1,9 @@
+psycopg[binary]==3.3.10
+psycopg-pool==3.3.4
+pikepdf==10.16.0
+oletools==0.60.2
+yara-x==1.25.0
+magika==0.6.3
+python-docx==1.2.0
+openpyxl==3.1.5
+reportlab==5.0.1

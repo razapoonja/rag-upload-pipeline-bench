@@ -1,6 +1,6 @@
 # Upload pipeline benchmarks
 
-Benchmarks and failure tests for the state table, outbox and scanner checks described in the article [The upload button is where your RAG pipeline really starts](https://medium.com/p/317536e99939).
+Benchmarks and failure tests for the state table, outbox and scanner checks described in the article [One 401 would have let every file into our RAG pipeline unscanned](https://medium.com/p/317536e99939).
 
 ## Setup
 
